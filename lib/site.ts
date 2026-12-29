@@ -1,0 +1,13 @@
+import { food } from "./food";
+export const site = { name: "Mohona", bn: "মোহনা", tagline: "travel in Bangladesh", url: process.env.NEXT_PUBLIC_SITE ?? "https://mohona.example" };
+export const menu: { name: string; href: string; bn: string; photo: string; line: string; items: { name: string; href: string }[] }[] = [
+  { name: "Places to go", href: "/places", bn: "কোথায় যাবেন", photo: "kaptai", line: "Seventeen places, from the coral island to the cold north.", items: [
+    { name: "Sea", href: "/places?kind=sea" }, { name: "Hills", href: "/places?kind=hills" }, { name: "Forest", href: "/places?kind=forest" }, { name: "Tea", href: "/places?kind=tea" }, { name: "Rivers", href: "/places?kind=river" }, { name: "History", href: "/places?kind=history" }, { name: "Cox's Bazar", href: "/places/coxs-bazar" }, { name: "The Sundarbans", href: "/places/sundarbans" }, { name: "Sreemangal", href: "/places/sreemangal" }, { name: "Old Dhaka", href: "/places/old-dhaka" } ] },
+  { name: "Things to do", href: "/things", bn: "কী করবেন", photo: "teaman", line: "Ten good ways to spend a day, one for each letter of the name.", items: [
+    { name: "Board a night launch", href: "/things#launch" }, { name: "Ask for more kacchi", href: "/things#kacchi" }, { name: "Nap on a houseboat", href: "/things#houseboat" }, { name: "Go quiet for gibbons", href: "/things#gibbons" }, { name: "Drink tea at the garden", href: "/things#tea" }, { name: "See a loom at work", href: "/things#loom" } ] },
+  { name: "Food", href: "/food", bn: "খাবার", photo: "pantailish", line: "What is famous, where it is best, and how to eat it.", items: food.slice(0, 10).map((f) => ({ name: f.name, href: `/food/${f.slug}` })) },
+  { name: "Festivals", href: "/festivals", bn: "উৎসব", photo: "durga", line: "What is on, month by month, with dates for your calendar.", items: [
+    { name: "Shakrain, January", href: "/festivals#shakrain" }, { name: "Language Day, February", href: "/festivals#ekushey" }, { name: "Pohela Boishakh, April", href: "/festivals#boishakh" }, { name: "Boat races, from August", href: "/festivals#nouka-baich" }, { name: "Durga Puja, October", href: "/festivals#durga-puja" }, { name: "Lalon Mela, October", href: "/festivals#lalon" } ] },
+  { name: "Plan your trip", href: "/plan", bn: "প্রস্তুতি", photo: "sadarghat", line: "Put places in order, see the route, then read what you need to know.", items: [
+    { name: "Build a route", href: "/plan" }, { name: "Visa and entry", href: "/plan#visa" }, { name: "Getting around", href: "/plan#around" }, { name: "Permits", href: "/plan#permits" }, { name: "Money and phone", href: "/plan#money" }, { name: "Health and safety", href: "/plan#safety" }, { name: "Useful words", href: "/plan#words" } ] },
+];

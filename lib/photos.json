@@ -1,0 +1,1313 @@
+{
+ "inani": {
+  "w": 3840,
+  "h": 2560,
+  "sizes": [
+   480,
+   960,
+   1600,
+   2560
+  ],
+  "tone": "#78b8f8",
+  "tiny": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAABQBACdASoSAAwAPu1iqk2ppaQiMAgBMB2JbACdEf/gPI700sk5mt0vDKPwAP6QHQVx/LrgGATU8iDBr+oGky8ZnXe3fk3zK6UBzOy+UBUVnE+U4mNPDh37FD7F5vQJ+BuThwujEZD5PwAA",
+  "alt": "A moon boat and coconut palms on Inani beach",
+  "title": "Inani Beach in the day (21 February 2014)",
+  "by": "Arjit Chowdhury",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Inani_Beach_in_the_day_(21_February_2014).jpg"
+ },
+ "moonboats": {
+  "w": 3840,
+  "h": 2560,
+  "sizes": [
+   480,
+   960,
+   1600,
+   2560
+  ],
+  "tone": "#a8b8c8",
+  "tiny": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwAwCdASoSAAwAPu1iqU2ppaQiMAgBMB2JYgCdMoADSy7gYPDbzU2AAP6uu4AsSBJYY2c+1EVvFZ0ITsH58PxH5B+EOf7y/AA=",
+  "alt": "Wooden moon boats resting on the sand at Cox's Bazar",
+  "title": "Sea Beach View",
+  "by": "Fahimabrar420",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sea_Beach_View.jpg"
+ },
+ "sajek": {
+  "w": 3840,
+  "h": 2560,
+  "sizes": [
+   480,
+   960,
+   1600,
+   2560
+  ],
+  "tone": "#98a8b8",
+  "tiny": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADwAwCdASoSAAwAPu1iqU2ppaQiMAgBMB2JQBOiP/wHmXb1RNqBc8OQAP5mYUR1tn1OE+bQSrPPMiTbsQkA+4nO1aPf3/iHGL71CNtR+3Ko7QbgvcVdBtfKe/O0x72Ly0J77RhFmH2xDFAA",
+  "alt": "A lone tree above the morning mist in Sajek valley",
+  "title": "Of Serene Sajek Valley",
+  "by": "G.B. G.Son",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Of_Serene_Sajek_Valley.jpg"
+ },
+ "paharpur": {
+  "w": 3840,
+  "h": 2543,
+  "sizes": [
+   480,
+   960,
+   1600,
+   2560
+  ],
+  "tone": "#e8e8e8",
+  "tiny": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAABQBACdASoSAAwAPu1iqU2ppaOiMAgBMB2JagCdMoR3Ff/gPIndLkJeeoGAAP7euIwe2DzAst1yrRemARoDDUx2MG/JNokucrHn3cdHti58rs/v7iaIR0FUBk340mIqf9u9BBQAAAA=",
+  "alt": "The brick temple mound of Paharpur beside a pool in evening light",
+  "title": "Somapura Mahavihara 2024 9",
+  "by": "Rangan Datta Wiki",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Somapura_Mahavihara_2024_9.jpg"
+ },
+ "paharpurair": {
+  "w": 1920,
+  "h": 1279,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#787848",
+  "tiny": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACwAwCdASoSAAwAPu1iqU2ppaOiMAgBMB2JQBOmUAA7ximT4PQWAAD+b8d28WN74AE1/x5FPjLbnM8OD8lhdX1R8B7/71oAAUTEgNYAAAA=",
+  "alt": "The cross-shaped temple of Paharpur seen from the air",
+  "title": "পাহাড়পুর বৌদ্ধ বিহারের আন্তরীক্ষ দৃশ্য",
+  "by": "Md. Ahsanul Haque Nayem",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%E0%A6%AA%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%AA%E0%A7%81%E0%A6%B0_%E0%A6%AC%E0%A7%8C%E0%A6%A6%E0%A7%8D%E0%A6%A7_%E0%A6%AC%E0%A6%BF%E0%A6%B9%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0_%E0%A6%86%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A7%80%E0%A6%95%E0%A7%8D%E0%A6%B7_%E0%A6%A6%E0%A7%83%E0%A6%B6%E0%A7%8D%E0%A6%AF.jpg"
+ },
+ "amiakhum": {
+  "w": 3840,
+  "h": 5760,
+  "sizes": [
+   480,
+   960,
+   1600,
+   2560
+  ],
+  "tone": "#080808",
+  "tiny": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAABwBQCdASoSABsAPu1kpk4ppaMiMBgMATAdiUAWI9wxxwB+nkzFIuUAjf4FcH4kwmqrOovAAP7szldXZaCzMrpNh1X31FwMLq4Jg7g9/olQ+LlTjxce4vdRzMT1xt75xf2qlcdRcKrYi7Ysj5DDVEqr9DW0AIkMw8xjFOfysgs4/hRqWfIqzt/0wepxipdd1BWBiQ/V9Cqi7gM9cJLQfCGX0dOCatu6Nx0dmdzx0pWr0IxEFaYOc2ngAAA=",
+  "alt": "Blue light in the river gorge at Amiakhum, Bandarban",
+  "title": "Amiakhum falls, bandarban , Bangladesh 3",
+  "by": "Asikul Islam Himel",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Amiakhum_falls,_bandarban_,_Bangladesh_3.jpg"
+ },
+ "ratargul": {
+  "w": 3840,
+  "h": 2475,
+  "sizes": [
+   480,
+   960,
+   1600,
+   2560
+  ],
+  "tone": "#081808",
+  "tiny": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAAAwBACdASoSAAwAPu1iqU2ppaOiMAgBMB2JbACdMoRwAB5LRbOtrGOMcugA/uy7YGBfYszoDSv1yuoZRQCndI3dBttacAyWrKJJFwuxUaN0AqQmccHDti8Pi4Ul0tfMkbMMWY4jls2WdjBR0zaAAA==",
+  "alt": "A wooden boat on green water at the edge of Ratargul swamp forest",
+  "title": "Ratargul Swamp forest Entrance",
+  "by": "Ajoy Chandra Sutradhar",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ratargul_Swamp_forest_Entrance.jpg"
+ },
+ "deer": {
+  "w": 3840,
+  "h": 2695,
+  "sizes": [
+   480,
+   960,
+   1600,
+   2560
+  ],
+  "tone": "#083858",
+  "tiny": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAACwBACdASoSAA0APu1iqU2ppaOiMAgBMB2JaACdIIp6g5/8B42eSQH97kbQ/RYAAP6767oW2EuxhrvjFypTswBAEyvfWyVVGqL8oMmVpsOf6VrErqn1zNWgkRe/GNewLZm0xK1T2/YETvVsx6fzwNHqb41BkRAA",
+  "alt": "Two spotted deer among mangroves in the Sundarbans",
+  "title": "Spotted Deer & Deer",
+  "by": "Md. Tareq Aziz Touhid",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Spotted_Deer_%26_Deer.jpg"
+ },
+ "sundarbans": {
+  "w": 1920,
+  "h": 1280,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#080808",
+  "tiny": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAACwAwCdASoSAAwAPu1iqU2ppaOiMAgBMB2JZwAALcDnqHK5i6XAAAD+M6F0jzNHvDG/0gy/h89/C+DTiBfeaooF5Ggb/6Ig4bB/HNI9wkskn3lQ4HqkvLNAiGFl2xLb56aYm5pNh9F/rrpUjoFAAA==",
+  "alt": "People cutting golpata leaves from boats in the Sundarbans",
+  "title": "Sundarbans Mangrove Forest",
+  "by": "MohammadRakibulHasan1977",
+  "lic": "CC BY 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sundarbans_Mangrove_Forest.jpg"
+ },
+ "tigress": {
+  "w": 3840,
+  "h": 2880,
+  "sizes": [
+   480,
+   960,
+   1600,
+   2560
+  ],
+  "tone": "#b8a878",
+  "tiny": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAACQAwCdASoSAA4APu1iqU2ppaOiMAgBMB2JQBOmUABp1eDwYJwAAP5QhtGLprpqkpT/Z6ble4FQoRc8jSaEAAAA",
+  "alt": "A tigress walking on the mud of the Sundarbans",
+  "title": "Sundarbans Tigress West Bengal 09",
+  "by": "Dr. Raju Kasambe",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sundarbans_Tigress_West_Bengal_09.jpg"
+ },
+ "bisnakandi": {
+  "w": 1800,
+  "h": 1200,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#88b8e8",
+  "tiny": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAwBACdASoSAAwAPu1kqk4ppaQiMAgBMB2JZgCdACHeiTkLd+ycvEom3wAA/d4C35Kz1ojQ3CCIKpC6XCQ3D6r2DdDXrZ4E8ZpcqWl/PnTA3hl/FTwlrmWhesMySbAoYXn2LAAA",
+  "alt": "A shallow stony river between green hills at Bisnakandi",
+  "title": "Beautiful Nature of Bichnakandi",
+  "by": "Musanna Habib",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Beautiful_Nature_of_Bichnakandi.jpg"
+ },
+ "rail": {
+  "w": 1920,
+  "h": 1280,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#080808",
+  "tiny": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAACQAwCdASoSAAwAPu1iqU2ppaOiMAgBMB2JQAAIOVfrmmihQgRwAP7vT8fG+1I9VmVBqkhGrAeHfHudC+eW+4j9w72esd9YWBLgyFB+RzgjVwkLwj8AAAAA",
+  "alt": "Sunlight falling on the railway line through Lawachara forest",
+  "title": "Life around jungle",
+  "by": "Pallabkabir",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Life_around_jungle.jpg"
+ },
+ "teaman": {
+  "w": 1920,
+  "h": 1440,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#f8f8f8",
+  "tiny": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAQBACdASoSAA4APu1iqU2ppaOiMAgBMB2JYgC06CGavjQoUqfghGrLAAD0dyADkjgFl7XvGOXmZas8sHd7dkJVgQJrdBXYaru4VKUPZ0Gzqxm3dmLyJstHAmiS4emjP/sj5SYSgfF7FpVm5dDUI2Raaf9UXlm64Wg2T0AA",
+  "alt": "A person carrying a load through a tea estate near Sreemangal",
+  "title": "View of Zareen Tea Estate with Man Bearing Load - Near Srimangal - Sylhet Division - Bangladesh (12950098074)",
+  "by": "Adam Jones from Kelowna, BC, Canada",
+  "lic": "CC BY-SA 2.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:View_of_Zareen_Tea_Estate_with_Man_Bearing_Load_-_Near_Srimangal_-_Sylhet_Division_-_Bangladesh_(12950098074).jpg"
+ },
+ "sadarghat": {
+  "w": 3840,
+  "h": 2558,
+  "sizes": [
+   480,
+   960,
+   1600,
+   2560
+  ],
+  "tone": "#989858",
+  "tiny": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAwCdASoSAAwAPu1iqU2ppaOiMAgBMB2JZgCdABm/Ky3sYTW3nfoAAP6CqTOLSceGnSSQNPbKBT+8WQS2hirYNK0aUEu5v+rnCLzZihpefrhA+Oov9FazwFnH3iaUpjfgAA==",
+  "alt": "Launches fanned out at Sadarghat river port, seen from the air",
+  "title": "Sadarghat river port Bangladesh",
+  "by": "Shafiul Islam Shaikot",
+  "lic": "CC BY 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sadarghat_river_port_Bangladesh.jpg"
+ },
+ "ahsan": {
+  "w": 1920,
+  "h": 1283,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#c8d8e8",
+  "tiny": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADQAwCdASoSAAwAPu1iqU2ppaOiMAgBMB2JYgCdACFp020qQnHpt8AA/pgkRfC0YJ8lX1Pc367Zj0flEz5q8jcIfFKyI2wS9dgomsZj5EiSBxOVFaHuW/wRbXscK7Hh8WwCOKAKIAA=",
+  "alt": "The pink front of Ahsan Manzil in Old Dhaka",
+  "title": "Ahsan Manzil-Front View",
+  "by": "Mahbub Hossain Shaheed (mahosha)",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ahsan_Manzil-Front_View.jpg"
+ },
+ "sixtydome": {
+  "w": 1920,
+  "h": 1275,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#e8e8f8",
+  "tiny": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAABQBACdASoSAAwAPu1iqU2ppaQiMAgBMB2JYgBUQtuyOBRCXcPCUKfVbQFQAP5ruze+MLJmfyT548OTE+9YMNjEXCb0SXTDL8Z9YoRaywCVTTrHRNaNbQOexb412bKtr4fwNgAeEMWackJ4j+J8cpan3HR9innMm6JUG6JS5YAAAA==",
+  "alt": "The path to the Sixty Dome Mosque in Bagerhat",
+  "title": "Sixty Dome Mosque in Bagerhat Bangladesh",
+  "by": "Rds26",
+  "lic": "CC BY-SA 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sixty_Dome_Mosque_in_Bagerhat_Bangladesh.JPG"
+ },
+ "kantajew": {
+  "w": 1920,
+  "h": 1440,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#f8f8f8",
+  "tiny": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAADwAwCdASoSAA4APu1iqU2ppaOiMAgBMB2JYwCw7Bn2qtgL2efCrXAAAP7x3N8PKlmEqE6SbBbRl81r0TrPd/gMxeTHDvSEsZck1kLe7o5ccqwKeYIFOkMh39bgeq2EBCeN9aCrcwqcV61ZUMR8YC2ql0AAAA==",
+  "alt": "The terracotta walls of Kantajew Temple",
+  "title": "Kantajew Temple, Dinajpur, Bangladesh (isometric view)",
+  "by": "Md. Rifat Hasan Jihan",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kantajew_Temple,_Dinajpur,_Bangladesh_(isometric_view).jpg"
+ },
+ "terracotta": {
+  "w": 1920,
+  "h": 1280,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#f8c898",
+  "tiny": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAADwAwCdASoSAAwAPu1iqU2ppaOiMAgBMB2JYgCdL1yBdssROYK6LmgAAOJEtUMYE9YByztyY1bmUOzNG+mcOVHXlwp0mjB7CL2hUWAdX1/M++C3vIYYYevZWe9Vc0KeNrha8l1+UTonHWwS1edBSObwKGEu1QwAAAA=",
+  "alt": "A terracotta panel of an elephant and riders at Kantajew Temple",
+  "title": "Kantajew Temple-Terracotta 4",
+  "by": "Shuvajit BD",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kantajew_Temple-Terracotta_4.jpg"
+ },
+ "panam": {
+  "w": 1920,
+  "h": 1440,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#f8f8f8",
+  "tiny": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAADQAwCdASoSAA4APu1iqU2ppaOiMAgBMB2JQBUeg+netO11D7t0D6AA+XC3dZVsM37ayQeExUzV4Mkg9tbtY+5kYBElAPblYAHkm1MKZUOc4AeYHn7/Vd67UbUml0DbODDhKCu+aVN7Or1aen4lxDFqPyg95fF+EpgAAA==",
+  "alt": "The empty merchant houses of Panam City",
+  "title": "Panam City, Sonargaon, 37",
+  "by": "Salim Khandoker",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Panam_City,_Sonargaon,_37.jpg"
+ },
+ "guava": {
+  "w": 1920,
+  "h": 1440,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#080808",
+  "tiny": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAADQAwCdASoSAA4APu1iqU2ppaOiMAgBMB2JZQCsIMgCN8QZEYO9oAAA/AEcqlas11URw11y8qkN2mcrc8+XU/ZvJo3c9G8FHSLQ6a0wC0dp51ftTIFOB+ppLSqlxPDuvfS3g/pj5GM8EE2Fz7yVncfVHME0H++FGKbYIWLLikfwAA==",
+  "alt": "Boats loaded with fruit at the floating market of Bhimruli",
+  "title": "Bhimruli Floating Guava Market, Jhalokathi, Barisal (2)",
+  "by": "Lonely Explorer",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bhimruli_Floating_Guava_Market,_Jhalokathi,_Barisal_(2).jpg"
+ },
+ "kuakata": {
+  "w": 1920,
+  "h": 1440,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#280808",
+  "tiny": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAwBACdASoSAA4APu1iqk2ppaQiMAgBMB2JZgCdMoAC7q+r0wGTtCqHuAAA9b8+XKvvhYEBsuJXL3Q1/6p+Kp4EaAf0o5i8YVCUEGyX8hJInrC8AAA=",
+  "alt": "Boats on the wet sand at Kuakata at sunset",
+  "title": "Sunsets at Kuakata Sea Beach",
+  "by": "Yahya",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sunsets_at_Kuakata_Sea_Beach.jpg"
+ },
+ "kaptai": {
+  "w": 1920,
+  "h": 1272,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#182818",
+  "tiny": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAABQBACdASoSAAwAPu1iqU2ppaOiMAgBMB2JZACdEf/gPP6m1ZC/47rBtwwAAP67UFCc0O1Pn33wx0N4/CAUaad8Uxl0fyO9x8Isq1ijHNworPame61WGBNjoKZDhXAd9K4EOvACv1jtMd8X+CYAAA==",
+  "alt": "The hanging bridge over Kaptai lake in Rangamati",
+  "title": "Hanging Bridge, Kaptai Lake",
+  "by": "Shakhawat Hossen Shafat",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hanging_Bridge,_Kaptai_Lake.jpg"
+ },
+ "nafakhum": {
+  "w": 1920,
+  "h": 1272,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#080808",
+  "tiny": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAQBACdASoSAAwAPu1iqU2ppaOiMAgBMB2JYwDE2CHo82TtMh+Uvb+AYAD+5Gf+aDu02cy8Q0BKkIqfO41k6+WonSyS9euxvafX+H03kbo6IOOCIhuVs08SssrcYTxPw45hqUr2BVLQA0rioAA=",
+  "alt": "White water at Nafakhum falls",
+  "title": "NafaKhum,Thanchi,Bandarban",
+  "by": "Nripo Khan",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:NafaKhum,Thanchi,Bandarban.jpg"
+ },
+ "haor": {
+  "w": 1920,
+  "h": 1280,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#888868",
+  "tiny": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAACQAwCdASoSAAwAPu1iqU2ppaOiMAgBMB2JQBWEGQAoUGd9o2VIAP6D/OkruzaCi19WY8nMVq/4y0vqKecWwuqeavZGKb6w4sJhbweliBW0BQMJtDMYtqeqxE1cIIxTKSMpZSeyrhQSAAAA",
+  "alt": "A shop boat on the clear water of Tanguar Haor",
+  "title": "Boat Shop at Tanguar Haor, Sunamganj, Bangladesh",
+  "by": "Kiron2208",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Boat_Shop_at_Tanguar_Haor,_Sunamganj,_Bangladesh.jpg"
+ },
+ "haorboat": {
+  "w": 1920,
+  "h": 1280,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#98c8f8",
+  "tiny": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAACQAwCdASoSAAwAPu1mq04ppaQiMAgBMB2JQBOgBDNfO5wnKMgAAP7FRastecj0BvbMAH2OcM2eUgXvNdpk7tH3TkGFVyrZ0bMoulS0h8EOfJnH/wTTj/4GZxJDP9wAAAA=",
+  "alt": "A small boat with a pink umbrella on Tanguar Haor",
+  "title": "Riverine transportation in Tanguar Haor, Sunamganj, Bangladesh",
+  "by": "Kiron2208",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Riverine_transportation_in_Tanguar_Haor,_Sunamganj,_Bangladesh.jpg"
+ },
+ "stmartin": {
+  "w": 1920,
+  "h": 1414,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#68d8f8",
+  "tiny": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQBACdASoSAA0APu1mqk4ppaOiMAgBMB2JagCdH8GJ/gNhmwJhJnYesAD8XVPa0KLpGAybCS5c1ng99ExwD30c/P6EmWi6hHZVmTH6NJXXhwcuvdiPO8iT3HgNOG2AAAA=",
+  "alt": "Coral rocks and turquoise water at Chera Dwip",
+  "title": "Coral Sea Beach of Chera Dwip, Saint Martin's Island (26629378198)",
+  "by": "Minhas Kamal",
+  "lic": "CC0",
+  "licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Coral_Sea_Beach_of_Chera_Dwip,_Saint_Martin%27s_Island_(26629378198).jpg"
+ },
+ "mongol": {
+  "w": 1920,
+  "h": 1440,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#d8e8f8",
+  "tiny": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAACQBACdASoSAA4APu1iqU2ppaOiMAgBMB2JYgCdMoADxXwRBHR4WNavnBY/MwAA/utqRIXVGzL4SpHe2YzaNcakITZEX1T/En1kj7PpcahGVAhyQA6TRTm2IpkElzQdGJ1NYi6YQZh3N1GjyF/VYuGGICjUzO+veyFE8X1Js/jbrXIAAAA=",
+  "alt": "Large painted birds in the New Year procession in Dhaka",
+  "title": "Mongol Shobhajatra, Pohela Boishakh (15)",
+  "by": "NahidSultan",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mongol_Shobhajatra,_Pohela_Boishakh_(15).jpg"
+ },
+ "boatrace": {
+  "w": 1920,
+  "h": 1280,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#e8e8e8",
+  "tiny": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADwAwCdASoSAAwAPu1kqk4ppaQiMAgBMB2JQBahF/hXHKX+7uZXXqHgAP7npvobtMgYj9iC5pqpGnnLF36SpqVeti8pZ6uE2tzurRpPgpy3PmHqKfVFPXX7be0AAA==",
+  "alt": "A long crowded racing boat in the monsoon",
+  "title": "MOMO1482",
+  "by": "Momo Mustafa",
+  "lic": "CC0",
+  "licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:MOMO1482.jpg"
+ },
+ "durga": {
+  "w": 1920,
+  "h": 1257,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#f8f8f8",
+  "tiny": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAACwBACdASoSAAwAPu1iqU2ppaOiMAgBMB2JZACdMoMnJ0fpc+fWtwDCrM0DhQoAAP7zgoC+Ae7Rrgu6X2UJmQbf/kaKSfYsul2b4qmw1Gqwf9tJjeB3M465/O4Cyl9Xo89hYBWCGzGaOeWldXFbmmSW2s9Z8zNUdel5Ofn3nuJn4hQxjKTlIh0Lt1YvgAAA",
+  "alt": "A Durga idol on the river before immersion",
+  "title": "Sharadiya Durga Puja idol immersion 2020-10-26 (PID-0032410)",
+  "by": "Press Information Department",
+  "lic": "Public domain",
+  "licUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Sharadiya_Durga_Puja_idol_immersion_2020-10-26_(PID-0032410).jpg"
+ },
+ "baul": {
+  "w": 1920,
+  "h": 1440,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#080808",
+  "tiny": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADQAwCdASoSAA4APu1iqU2ppaOiMAgBMB2JQAAMMCc0ZjBdAJG/GpAA/tymDNW0ZmRyMFoJAuJbCLEYLkgw8GD/LLPRSFT58vGY+QpdLVjmDBQT5j+2E9kSAOu2Qxwlw7kfTfNgYcykXKlEekpJ5A34fu6HbQAA",
+  "alt": "A baul singer in red playing a string instrument",
+  "title": "Man of Heart",
+  "by": "Bijoykrishnaa",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Man_of_Heart.jpg"
+ },
+ "jamdani": {
+  "w": 1920,
+  "h": 1280,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#080808",
+  "tiny": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAABQBACdASoSAAwAPu1iqU2ppaOiMAgBMB2JbACdEfVALG3wKjin1cOzUt4AAP7lLNFm80bfjnJdw4f7wgzG0eEgD+d2kjrpmbxNp9EXJmVetz4HFi+R+KUoKEiKt91yBJn0fAJ9933RyZa6c1xy/TYm2sdG2J7HCdk/y/LgP07t1ugA",
+  "alt": "Hands weaving a blue jamdani",
+  "title": "Traditional Jamdani Weaving",
+  "by": "Joysaha.bd",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Traditional_Jamdani_Weaving.jpg"
+ },
+ "hilsa": {
+  "w": 1920,
+  "h": 1440,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#080818",
+  "tiny": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAAAQBACdASoSAA4APu1iqU2ppaOiMAgBMB2JZAC06B4f9g4a6Ah00a9MIAD+waQ1hbmpRkBI71tXKvTgDk5Nr8JeL+cbHqB/GBkAYIkcWwRL2M/nK7XqMmT+65n8NuOeYIWGu/7puvYBIuspi1waRJbazi6eWSqgVVzLdEZGnqVekD770b68nXF1FIejnAAA",
+  "alt": "Hilsa fish at a market stall in Dhaka",
+  "title": "Hilsa Fish in Dhaka-1",
+  "by": "DelwarHossain",
+  "lic": "CC BY 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hilsa_Fish_in_Dhaka-1.jpg"
+ },
+ "kacchi": {
+  "w": 1920,
+  "h": 1440,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#e8d8b8",
+  "tiny": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAADwBACdASoSAA4APu1iqU2ppaOiMAgBMB2JbACdMoRwIsC/oAIgqtoP6Z48KwTztWAA/sKd0rFtSstL48CcMvCqbqLVh12eqvqVRjquPG5g2oZYOTWFCnKEmb5gwDgpfaCidxyDkZaWjtupjOLLrL3EPkYbk0dEMUvZ99VUQRpoclKiaanCdUxZOYQPF5T5xDIrlKG+a/EuF3AzCLshn0a08XvH0jHuIaAgAA==",
+  "alt": "Kacchi biryani with potato",
+  "title": "Bashmati Kacchi 03",
+  "by": "Yahya",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bashmati_Kacchi_03.jpg"
+ },
+ "pitha": {
+  "w": 1920,
+  "h": 1280,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#080808",
+  "tiny": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAAAwBACdASoSAAwAPu1iqU2ppaOiMAgBMB2JYgC7ABxLZVKvVV+Hv8lKQAAA/qNo8iAHbA446KudJZvgvS6dbq2vKBZ4ck85rLUlkarcp1fSMobvbo2UfzZiGjt85wZln8ggdT51o/iCTAXArKBQsRF3wjW270nc/N9i8Bqs5jgaAAAA",
+  "alt": "A chitoi pitha rice cake on a plate",
+  "title": "Chitoi Pitha",
+  "by": "Jubair Bin Iqbal",
+  "lic": "CC BY 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chitoi_Pitha.jpg"
+ },
+ "mustard": {
+  "w": 1920,
+  "h": 1440,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#e8b878",
+  "tiny": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADQAwCdASoSAA4APu1iqU2ppaOiMAgBMB2JaACdMoADYGJQSL+9msAA/Nb7BFrvf5d57ErUzWiFU95W85Xeg6BVWw//Xq7K9agQ+COZ7FI66azmYM4rBz0zseUBfmgA",
+  "alt": "A mustard field in yellow flower at sunset",
+  "title": "Sunset over mustard field",
+  "by": "Own work by Wikimedia user",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sunset_over_mustard_field.jpg"
+ },
+ "padma": {
+  "w": 3840,
+  "h": 2516,
+  "sizes": [
+   480,
+   960,
+   1600,
+   2560
+  ],
+  "tone": "#080808",
+  "tiny": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAABQBACdASoSAAwAPu1iqk4ppaQiMAgBMB2JZgCdIHGJ/gNnv1OYtTBM3ocAAPHTOcACtdv7KWcxwH3NCn7g2JqF/Us4KCqDHc50XZRmpjDED3wL3LaXnhYj1IAN7HrtjB8wAA==",
+  "alt": "Boats on the Padma river after sunset",
+  "title": "Boats are on Padma river",
+  "by": "Pantho Reja bd",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Boats_are_on_Padma_river.jpg"
+ },
+ "boatsair": {
+  "w": 3840,
+  "h": 2719,
+  "sizes": [
+   480,
+   960,
+   1600,
+   2560
+  ],
+  "tone": "#c8a868",
+  "tiny": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAACwAwCdASoSAA0APu1iqU2ppaOiMAgBMB2JYgCdABm1d/qwWQ8CAAD7ln6UfR/IRRrAemvP3RqRftnzW95cf2KEeZA6dqFzJVBSY9GmRMaa4vYLDPYofa2LzqRW5MpRQOD5UVa8Iy0/+IAA",
+  "alt": "Wooden boats lined up on a river bank, seen from the air",
+  "title": "Ratargul 0276",
+  "by": "Abdulmominbd",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ratargul_0276.jpg"
+ },
+ "bird": {
+  "w": 1920,
+  "h": 1280,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#7898b8",
+  "tiny": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAwBACdASoSAAwAPu1iqU2ppaOiMAgBMB2JYwCdMoADDrfXbo3GBRU+vbQA/h8jVT/dXISKiGQ6EGuhlUb6yo9sju37D95b9InS/zT0jh8W+/qXC+/aeO4WpUAeKl9QrigAAA==",
+  "alt": "A swamphen taking off from the water",
+  "title": "Flying Swamphen",
+  "by": "TarikHasan70",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Flying_Swamphen.jpg"
+ },
+ "harvest": {
+  "w": 1920,
+  "h": 1280,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#d8f8f8",
+  "tiny": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAQBACdASoSAAwAPu1iqk2ppaQiMAgBMB2JZACdMoADTpgZjUcmTMfmAAD2vYcbDFpvLKeuB/z+4Z3EBdDVUxUEHuvaiyPHTXLGRXrc9HTa9X56xwQOAgfl+64jY5hKSbYhtVS+JpPavWaQAAA=",
+  "alt": "Farmers cutting rice",
+  "title": "Rice harvesting by farmers in a wetland field, Bangladesh 2026 03",
+  "by": "A S M Jobaer",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rice_harvesting_by_farmers_in_a_wetland_field,_Bangladesh_2026_03.jpg"
+ },
+ "net": {
+  "w": 1920,
+  "h": 1440,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#586878",
+  "tiny": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAwBACdASoSAA4APu1iqU2ppaOiMAgBMB2JZQCdEf/gMO+rZzaOe45rCOAA/o75r7/gINYa5wXpphPZ9BVQurt8JbQt6urgAWTYVdo2TBCkg7Z+9NfQqJrXVj/c/aLgVWgcvwHXYIiAAA==",
+  "alt": "People pulling a fishing net on the beach, seen from the air",
+  "title": "Beach Fishing",
+  "by": "Muhammad Amdad Hossain",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Beach_Fishing.jpg"
+ },
+ "rickshaw": {
+  "w": 1920,
+  "h": 1446,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#d8d8e8",
+  "tiny": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAABQBACdASoSAA4APu1iqU2ppaOiMAgBMB2JQBdgMZPZNHWpHk5rj4r7Gw/AAPxkOIbi4gSzT8PjA6CWo7We51pglI9umgS+OCPWOI3mJCCs8rDrMjb7dEyUK6HSmPvM1tAcH6ixFtTe2HXTy355fGztzm8kh8fkzVuAwWV/EVhXpc7EcOeR/+awpoYQeJuA6gAAAA==",
+  "alt": "Hand painted rickshaw art",
+  "title": "Hand-painted rickshaw art 03",
+  "by": "Salma Akter Choity",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hand-painted_rickshaw_art_03.jpg"
+ },
+ "gardens": {
+  "w": 1920,
+  "h": 1279,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#685838",
+  "tiny": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADQAwCdASoSAAwAPu1iqU2ppaQiMAgBMB2JYwCdABKiNSp8dtoTZAAA8CvDJbJD5tv0baQBsFcDZq1YexNc/qdNSjac3Qnyfo5/q7luo/zL7Q0xKKDkRHEAsp2tQAAA",
+  "alt": "Floating vegetable gardens and a boat, seen from the air",
+  "title": "Traditional floating vegetable garden 34",
+  "by": "Azimronnie",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Traditional_floating_vegetable_garden_34.jpg"
+ },
+ "teamist": {
+  "w": 3840,
+  "h": 2442,
+  "sizes": [
+   480,
+   960,
+   1600,
+   2560
+  ],
+  "tone": "#f8c878",
+  "tiny": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAAAwBACdASoSAAsAPu1iqU2ppaOiMAgBMB2JYgCdEf/gPKHWvTpf034jJSwA/eNYs+CXku5LJx/UyqQUBJtUnX6XCLZidYxFfvlPfdxonXKDVi5RkczEzWEMJqkeApftx9MQs+AcLi+cjjmthgAAAA==",
+  "alt": "A person walking through a tea garden with misty hills behind",
+  "title": "Jaflong Sylhet",
+  "by": "Abdul Momin",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Jaflong_Sylhet.jpg"
+ },
+ "jaflong": {
+  "w": 1920,
+  "h": 1440,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#080808",
+  "tiny": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADwAwCdASoSAA4APu1iqU2ppaOiMAgBMB2JYgCdMoACTNu1cxclTWcEAM3yw9MvWLfnAJZTemoT3zF/oJ5heVurNbcCZBb0P9fH0ajWQTF/BBH1DMNUoksyqlrBa3SSgAA=",
+  "alt": "River stones and forested hills at Jaflong",
+  "title": "Jaflong, Sylhet (2025)",
+  "by": "Derived Constant",
+  "lic": "CC BY 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Jaflong,_Sylhet_(2025).jpg"
+ },
+ "kantafront": {
+  "w": 1920,
+  "h": 1280,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#f8d8b8",
+  "tiny": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADwAwCdASoSAAwAPu1iqU2ppaOiMAgBMB2JQBOmUABffDasPOo68/qAAP6QlzhYPPCHakRNXL1KONckWAXzf0e71pqyQQhRP5w693JcmfItE4tvSRlWb9VkD3pyX8eqhALp+j7AAAA=",
+  "alt": "The front arches of Kantajew Temple",
+  "title": "Kantajew Temple-front",
+  "by": "Shuvajit BD",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kantajew_Temple-front.jpg"
+ },
+ "pantailish": {
+  "w": 3840,
+  "h": 2553,
+  "sizes": [
+   480,
+   960,
+   1600,
+   2560
+  ],
+  "tone": "#486808",
+  "tiny": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAAAQBACdASoSAAwAPu1iqU2ppaOiMAgBMB2JbACdMoGvwAJ00N2/QgRgAAD+0drWIgV4ztS6pOGqu1z5sepxycyyVINw2UaLhL2EwLVvhAeJ56CWtSHgJjk5hFYwvlHHhM3YfjAm8Qn0o0/LcEaMxRlcyKuiGIZTqgGCfmlya2hcmu5xTxorKvBD/vygwCtz1pRqOi2IZAAAAA==",
+  "alt": "Panta rice with fried hilsa and bhorta in a clay dish",
+  "title": "Panta Ilish - a traditional platter in Pohela Boishakh 2016 (01)",
+  "by": "Moheen Reeyad",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Panta_Ilish_-_a_traditional_platter_in_Pohela_Boishakh_2016_(01).jpg"
+ },
+ "ilishfish": {
+  "w": 2975,
+  "h": 2633,
+  "sizes": [
+   480,
+   960,
+   1600,
+   2560
+  ],
+  "tone": "#c8c8b8",
+  "tiny": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAQBACdASoSABAAPu1iqU2ppaOiMAgBMB2JYwDCgBIlJviVww6uBV2twAD+kWMgi3go83p0YmvdyTrE6ZMUZkvE37edjUAdpK9m2KtLTHlcmq7V2P2gYGJsmV7NjWeF8I4vjvDK7tm9z9Khc7blOg4v1Wdf4JEpCTBf18i2kAA=",
+  "alt": "A whole hilsa seen from the side",
+  "title": "Ilish Mach (Hilsha Fish)",
+  "by": "AshiqJB007",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ilish_Mach_(Hilsha_Fish).jpg"
+ },
+ "ilishplate": {
+  "w": 1920,
+  "h": 1920,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#686858",
+  "tiny": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAABQBQCdASoSABIAPu1wsFIppiSiqAgBMB2JZQC1Gw6ltwXpzFrwLWI6bTE8DVJDdwEN1gAA/LSoDDkvTOV0rjHr/y/BNmO5yEolpDEnjMWXhimEjx7pueKghsOLD78W2M3+iFgLlV3r2Y/8F4rFrFIvqfjD0q4S5jD+UywEqjaGme3GCseXMx3hMn/Tv8WwodrE/mYnn+Fz+PGR8GW9unVvApKi38lEzracd48FbuAAAA==",
+  "alt": "Fresh hilsa on a round steel plate",
+  "title": "Hilsha (Tenualosa ilisha) for sale at Sonargaon, Narayanganj, Bangladesh.",
+  "by": "Salim Khandoker",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hilsha_(Tenualosa_ilisha)_for_sale_at_Sonargaon,_Narayanganj,_Bangladesh..jpg"
+ },
+ "ilishbhaat": {
+  "w": 1920,
+  "h": 2400,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#382828",
+  "tiny": "data:image/webp;base64,UklGRuIAAABXRUJQVlA4INYAAABwBQCdASoSABcAPu1urlKppiQiqAgBMB2JYgCdMtPzGBScx0DyYBCvJKJkSyvxVKLuocaIAP7ZgTuzkHY268/eb1i7Jodt0yGUd4rIGRazjlnqrCLxOhpHWZgqmskEA3ynuhqYqtgtE85LaatdrU8awHba7NrxzypUCK6uv2Onu1psvw9pya48n4nF99D1KniCVVqpJBCyhRmI6d+BHYV22PjHJYJpfgVmfZ2Ir5yN6Yq1tUDj2nwnSh4cDgsw+VkMowhEEwywdByNYzlkFdncFuTTt8gA",
+  "alt": "Fried hilsa on rice in a clay plate, seen from above",
+  "title": "Ilish Bhaat",
+  "by": "Sohel Commons",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ilish_Bhaat.jpg"
+ },
+ "bhorta": {
+  "w": 1536,
+  "h": 2048,
+  "sizes": [
+   480,
+   960,
+   1536
+  ],
+  "tone": "#d8d8c8",
+  "tiny": "data:image/webp;base64,UklGRuYAAABXRUJQVlA4INoAAADQBQCdASoSABgAPu1sq1EppaOiqAqpMB2JbACdMoR110fI0l6eHjNLuRIwG13plXi0E9ZcgT8AAPY5iBAmZ1HS66zf/2npfajE6t1glFqOIPYJCHkZVPtLsd/ZIOLdXXJYFIrDAUwWQg126wP6RVFYJKOUiCTd8z5Bd/BhdXW+U3OB9ZIll4IIo5YMZIkxHfE2gMALq2cdxRL//8Xk9cAh6IvxnR6Ds2YmxoRv6bppwDm/E5yNJKeR1vazZHo1uHjDl/4cmWh/Ha6yFuiCjJfEWALmEBq5YgAAAA==",
+  "alt": "Rice with small clay bowls of bhorta and meat",
+  "title": "ভাত, মাংস ও ভর্তা",
+  "by": "রিজওয়ান আহমেদ",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%E0%A6%AD%E0%A6%BE%E0%A6%A4,_%E0%A6%AE%E0%A6%BE%E0%A6%82%E0%A6%B8_%E0%A6%93_%E0%A6%AD%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BE.jpg"
+ },
+ "bhortarow": {
+  "w": 1536,
+  "h": 2048,
+  "sizes": [
+   480,
+   960,
+   1536
+  ],
+  "tone": "#281808",
+  "tiny": "data:image/webp;base64,UklGRuoAAABXRUJQVlA4IN4AAADwBQCdASoSABgAPu1qrVCppaQiqAqpMB2JagCxHzRA/0pxUAMVYPhLVBUE4AA9QXf+zvtrIYCJeADNpUhIKEOYgN0pM+Jv2pAZlFuDBY4c6MhbYj8IFIa5C1zgllVdqxFFK8UgGaDR6Xgryy4Au/5bKQQCuEpsfO+zHyT5nxc9M+h+ZRo9jDyh5FbntM4ppDWVrZdh+i08Dp8rbxH9C8YdVwGweGpnTuizqg/B6WYWP9JUTgAw1xehgVthPDUXh9yh1LelmHEAo3czasJK+xLPCl67kAI5xBrichTCAAA=",
+  "alt": "Many kinds of bhorta in bowls at a stall",
+  "title": "হরেক রকম ভর্তা",
+  "by": "রিজওয়ান আহমেদ",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%E0%A6%B9%E0%A6%B0%E0%A7%87%E0%A6%95_%E0%A6%B0%E0%A6%95%E0%A6%AE_%E0%A6%AD%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BE.jpg"
+ },
+ "kala": {
+  "w": 3840,
+  "h": 2560,
+  "sizes": [
+   480,
+   960,
+   1600,
+   2560
+  ],
+  "tone": "#f8f8f8",
+  "tiny": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAAAQBACdASoSAAwAPu1iqU2ppaOjMAgBMB2JZACdG1/Dx2G20eyS0yuVAAD+7eGDV4KEYmFKDFqNFe44gDR8rkJ5fZq9tQhV2aR0rQTkr4uicTIZTRWA+snkUTaDbDOEBwz9udGtIjY0wRgnK6wZLoppojFs1GAA",
+  "alt": "Dark, slow cooked beef in a clay bowl",
+  "title": "Kala bhuna 2",
+  "by": "Dolon Prova",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kala_bhuna_2.jpg"
+ },
+ "mezban": {
+  "w": 1920,
+  "h": 1440,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#080808",
+  "tiny": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAABwBACdASoSAA4APu1iqU2ppaOiMAgBMB2JYwC0+f/gMVX0fqvbLQ03Zmm4kAD+8Rmmuwx85pbsXtCACsH/6JpheEKduaQ7wOqaw9S30AD4r29i9QycDmBt2Yk1Fe7Oih25G+Yiom/9ZLFuqBqE1ggr+FXiiu15gidXA9FeOgSsAzGZiCx9jrAA",
+  "alt": "A mezban meal in clay pots in Chattogram",
+  "title": "Mezbani meal from a famous restaurant in Chittagong Bangladesh",
+  "by": "Sm faysal",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mezbani_meal_from_a_famous_restaurant_in_Chittagong_Bangladesh.jpg"
+ },
+ "fuchka": {
+  "w": 3840,
+  "h": 2560,
+  "sizes": [
+   480,
+   960,
+   1600,
+   2560
+  ],
+  "tone": "#b87838",
+  "tiny": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAABQBACdASoSAAwAPu1iqU2ppaOiMAgBMB2JbACxG1yBkVhy0gW/+Ze3LNAAAPghD4872w+NFNLjlIxBXJ2g/nSypwrbQ0mGJ+O8Gq/QadHsfoMI1uDGVrL/leOgnCeLn2QwGO54kpOPlcGQuyozhoAAAAA=",
+  "alt": "Filled fuchka in a clay dish on a wooden table",
+  "title": "Fucka bangla food",
+  "by": "Jubair Bin Iqbal",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fucka_bangla_food.jpg"
+ },
+ "fuchkaset": {
+  "w": 1920,
+  "h": 1282,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#685858",
+  "tiny": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAACQAwCdASoSAAwAPu1iqU2ppaOiMAgBMB2JZgCw7CDMsk9PDTmgAP6mwGF9Z21AZKi5GQ3X/TJGERRklNuCNT3+/V+zD9RtM1Dn54w3ZF2L4g11CBqUpfC8E9P7gKR/Crv3Gznx2r7O95DKM1IPK6N8r/s9xVincwAAAA==",
+  "alt": "Crisp fuchka shells with bowls of filling around them",
+  "title": "স্পেশাল ফুচকা",
+  "by": "Munni Akter Mim",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%E0%A6%B8%E0%A7%8D%E0%A6%AA%E0%A7%87%E0%A6%B6%E0%A6%BE%E0%A6%B2_%E0%A6%AB%E0%A7%81%E0%A6%9A%E0%A6%95%E0%A6%BE.jpg"
+ },
+ "sutli": {
+  "w": 1920,
+  "h": 1280,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#080808",
+  "tiny": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAABQBACdASoSAAwAPu1iqU2ppaOiMAgBMB2JZAC7EfqgPHDCCiBSZCE8M3gAAP494n8DG3lMjMuTYo5pHzrNwYWI/B5gufR7T/g+BLFsi4TY+/0uMpKr8ho6tRjlqFruhjJi2YfImB7vEi6ak6elVxwSioxIycETVXUYaEggBKRKAlZRsX4H3F92gAA=",
+  "alt": "Suti kebab on a tray at the Chawkbazar iftar market",
+  "title": "Suti kabab at chawkbazar iftar market",
+  "by": "Wasiul Bahar",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Suti_kabab_at_chawkbazar_iftar_market.jpg"
+ },
+ "shik": {
+  "w": 1920,
+  "h": 1440,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#f8f8f8",
+  "tiny": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAAAQBACdASoSAA4APu1iqU2ppaOiMAgBMB2JQBOgMYdVJ3KiQQdwumr3AAD+NHGRPBXOhdbzHs+zwdUpyK45BLBQWeRZruvmAHwup0/EFHP02B1nhx3mPG0uN811CDbF3NwGVI/aIBjkbx6vt351JFtHz65wIoHSjn7Iust9jeCEj3V8R1dkv8PThmK0PisK8seKKCEWUIUWAASQAAA=",
+  "alt": "Skewers of kebab over charcoal in the street",
+  "title": "Shikh kabab1",
+  "by": "Md.Saiful Aziz Shamseer",
+  "lic": "Public domain",
+  "licUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Shikh_kabab1.JPG"
+ },
+ "jilapi": {
+  "w": 1920,
+  "h": 2880,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#080808",
+  "tiny": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAAAQBQCdASoSABsAPu1oqU+ppaOiKA1RMB2JaAB+pTy8Dqn6q9G8+ZlcHOdfEbw2h2AAAP76kHUBZW02YsCF+g5VE99JGdq0M9kvLAc0CXCvz0UP3Vv0B+9M21cxAmbEH8kBDlmj0jPUDEU86Nq2p28nnXSpNC73jMSAvqne7QEuk7GZH3nkrsrjaq+yDqn5VH56dKQA",
+  "alt": "A tall pile of thin orange jilapi, with sugar falling on it",
+  "title": "Reshmi Jilapi",
+  "by": "Sohel Commons",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Reshmi_Jilapi.jpg"
+ },
+ "shahi": {
+  "w": 1920,
+  "h": 1440,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#b86838",
+  "tiny": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAQBACdASoSAA4APu1iqU2ppaOiMAgBMB2JbACdMoRwABpNUl7lCv4GAAD+GKnQvpHFXY83dwL2KsNgp9ENriY3nErhKuceD++mwC6JB/QPW4I+op0ZCeQXWy9HMd2cO0PGRXCmbAmPUkmKC7ILcm9pGGBMzqmlDcMb7oAA",
+  "alt": "Very large jilapi on a market stall",
+  "title": "Jilapi2",
+  "by": "Md.Saiful Aziz Shamseer",
+  "lic": "Public domain",
+  "licUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Jilapi2.JPG"
+ },
+ "khichuri": {
+  "w": 3840,
+  "h": 2563,
+  "sizes": [
+   480,
+   960,
+   1600,
+   2560
+  ],
+  "tone": "#d8e8e8",
+  "tiny": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAADQAwCdASoSAAwAPu1iqU2ppaOiMAgBMB2JbACdMoR4GCWheiPmiBAA/sUdgiNUm8fftCxpfRxhVoAmPwLIPYMsLw/faq131MZkGrHfP5mDIn0qPnh9jaCmZOfU9hzxtjr77+h712Nqofxnb4hihFCtD/WMAA==",
+  "alt": "Yellow khichuri with chicken, egg and lime",
+  "title": "চিকেন খিচুড়ি",
+  "by": "Munni Akter Mim",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%E0%A6%9A%E0%A6%BF%E0%A6%95%E0%A7%87%E0%A6%A8_%E0%A6%96%E0%A6%BF%E0%A6%9A%E0%A7%81%E0%A6%A1%E0%A6%BC%E0%A6%BF.jpg"
+ },
+ "puli": {
+  "w": 1920,
+  "h": 1440,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#883808",
+  "tiny": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAADwBACdASoSAA4APu1iqU2ppaOiMAgBMB2JbACdMoRwN4Ayv8B8tpxzh+4uK0WRzIAA4gJlQx6xC/T8BjY+3CANVhBCYB2uvYHcnhxOIFHCqd8BKIJhHdXoylugfkA0OcAyJ0qsx+NH9p78FX/0+L9wY2feJWKeR5V/Meeav76JUQZ9oDXbOSD2oDGLENnb9to25Neo6gXNonNVzdAG9UsgAAA=",
+  "alt": "A pile of golden fried puli pitha",
+  "title": "Puli pitha 08",
+  "by": "Mmrsafy",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Puli_pitha_08.jpg"
+ },
+ "chitoi": {
+  "w": 1920,
+  "h": 1437,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#e8d8b8",
+  "tiny": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAQBACdASoSAA0APu1iqU2ppaOiMAgBMB2JagCxG1yB24wcTdUtOlQmAAD+1Go+RzRjoNNUb+yTtg2gWMEWtXfwqbxoHLyXUzImzEjYzWQwuSHugzRPdXyAzZwzb3Cl8YLXn7uxMCbcqC02AAA=",
+  "alt": "White chitoi pitha with three kinds of bhorta on a clay plate",
+  "title": "Chitoi Pitha with Vorta ( চিতই পিঠা )",
+  "by": "Evening42",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chitoi_Pitha_with_Vorta_(_%E0%A6%9A%E0%A6%BF%E0%A6%A4%E0%A6%87_%E0%A6%AA%E0%A6%BF%E0%A6%A0%E0%A6%BE_).jpg"
+ },
+ "payesh": {
+  "w": 1920,
+  "h": 1280,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#280808",
+  "tiny": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAACQBACdASoSAAwAPu1iqU2ppaOiMAgBMB2JZgCdMoGv/gN8/vqIfxaPwGjJBgAA4ZqaY9Ny6dOYW1RJCu8nIbxL+3mvRPuvrynToZv24HQKB7OlNQlYBopdGwFmTBGUp7RDzr7PWWVrvtDvxXu2OSEoKPIZGuTIOYdqSxnZh7GQlhO2yYDbQRW+AAA=",
+  "alt": "Rice pudding with date palm molasses in a clay bowl",
+  "title": "খেজুরের গুঁড়ের পায়েস, দিনাজপুর (2)",
+  "by": "Dolon Prova",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%E0%A6%96%E0%A7%87%E0%A6%9C%E0%A7%81%E0%A6%B0%E0%A7%87%E0%A6%B0_%E0%A6%97%E0%A7%81%E0%A6%81%E0%A6%A1%E0%A6%BC%E0%A7%87%E0%A6%B0_%E0%A6%AA%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%B8,_%E0%A6%A6%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%9C%E0%A6%AA%E0%A7%81%E0%A6%B0_(2).jpg"
+ },
+ "doi": {
+  "w": 1920,
+  "h": 1440,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#a8b8b8",
+  "tiny": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAABwBACdASoSAA4APu1iqU2ppaQiMAgBMB2JaACdLwJ5WAVpWQupTPHQ7mJH4AD+q4wSzLpgrIDonIigdQfkyGPu6wyxpzAo6kx1ItrTHmOaI6r7flK18EqVfZYP88LrA6LbrNRp833+YuAvarf8HJrVjjlZ2KXMl+2FILwcItjDoAAA",
+  "alt": "Bogura yoghurt set in a wide clay bowl",
+  "title": "Bograr dahi",
+  "by": "RockyMasum",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bograr_dahi.jpg"
+ },
+ "roshmalai": {
+  "w": 3840,
+  "h": 2560,
+  "sizes": [
+   480,
+   960,
+   1600,
+   2560
+  ],
+  "tone": "#080808",
+  "tiny": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAACQAwCdASoSAAwAPu1iqU2ppaOiMAgBMB2JbACdAArt93bk8jewAP5VLAHmrShZxR7LSPCWgdlBWk1s74qAqtxK2UZ/vpO9Y7w14L+vOdRIhpZzDYk8rFnJqLFdCNhIv2cf5bYKd9lvODvnkUMX2s2c0nZWTNzWGISfJd3r3f1MEygZOkCRMMh8AAA=",
+  "alt": "Soft white sweets in yellow milk with nuts",
+  "title": "Ras Malai 2",
+  "by": "Shaharbano",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ras_Malai_2.JPG"
+ },
+ "mishti": {
+  "w": 1920,
+  "h": 1372,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#f8f8f8",
+  "tiny": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAABQBACdASoSAA0APu1iqU2ppaOiMAgBMB2JZgCdH8GJ/gOejILnSub3ibMQAP6ZL9JebhCX5+I8uFRN4jUOq4ZnVbsqqRunhl+Ho0weU/roUa1jmM4LtjVHO/vhOjqnVrfwK10pi/Gz5QofqVOvgvNiNUtcorbkB+AM1X+wiGftCRgCNIeYA/wAAsDbexYb5i0JuAynIAAAAA==",
+  "alt": "Trays of chomchom and other sweets in a shop",
+  "title": "Typical Bangladeshi sweets",
+  "by": "Sm faysal",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Typical_Bangladeshi_sweets.jpg"
+ },
+ "sevenlayer": {
+  "w": 1920,
+  "h": 1440,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#080808",
+  "tiny": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAACQAwCdASoSAA4APu1iqU2ppaOiMAgBMB2JYwCdAB9cvj361G04AP7y4kN9zW6+RhCfjK0+//CDCFGuCOxcwF/dvPlZ5U/27zK7DQ5CCMYiH+sVFE8YiFc8yg9yOc/tdNmcf+ikzF1dWFakqCz7HFwMzUAnVOFxulfYoDwA",
+  "alt": "A row of glasses with layered tea",
+  "title": "7 color tea",
+  "by": "Salim Khandoker",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:7_color_tea.jpg"
+ },
+ "sevenglass": {
+  "w": 1920,
+  "h": 1440,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#080808",
+  "tiny": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAACwBACdASoSAA4APu1iqU2ppaOiMAgBMB2JQBOmUBRATQAgMV/gTu3KXP5WCEVAAP7ypr5nATBsMbLG9b9WZ7Vd3n4qIP28oP+nkHW8edCSP8vrb67L+5H7cndPkhDjqNcgfiY/mTj9HC5YLQTufsj8xfpiu78+H4WhB8FkKQQATibmOhK+Da5fm0Op50nfryOGo4LG4GgAAA==",
+  "alt": "A glass of tea in several layers on a saucer",
+  "title": "Seven Layers Tea (02)",
+  "by": "Moheen Reeyad",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Seven_Layers_Tea_(02).jpg"
+ },
+ "shutki": {
+  "w": 1920,
+  "h": 1440,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#f8f8f8",
+  "tiny": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADQAwCdASoSAA4APu1iqU2ppaOiMAgBMB2JZwDDNCPn8rEd6WGH6tgA/us1fESxZrBu61AdOCN4DmniViH7tVLNiKtGHb1VfG+ZJxiGAQs9kVhXret2KHV/QHCHC4AA",
+  "alt": "Long ribbon fish drying in rows at Cox's Bazar",
+  "title": "Dried Trichiurus lepturus at Cox's Bazar",
+  "by": "Rht bd",
+  "lic": "CC BY 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dried_Trichiurus_lepturus_at_Cox%27s_Bazar.jpg"
+ },
+ "shutkiair": {
+  "w": 1920,
+  "h": 1440,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#080808",
+  "tiny": "data:image/webp;base64,UklGRtIAAABXRUJQVlA4IMYAAADQBACdASoSAA4APu1iqU2ppaOiMAgBMB2JZgC7ICdJ/jDwc25NLX93vy7CSUnAAAD9SYWmsG36BFjPRHZZn+kPrZCUQK1xnCzuHtmosxd65dw1U4DCvDZvQWRbvD21ZmBY4sfplVIQkRDRMfDFeNJqtq+/WSwA6CqDuzBsGJbSjxFRImk6vit/fSdMM17lXdFH5qOalrmA0OCzBp9+SZ8Jb3sgkbP1nqXDOKaQbWWY4EyPOq1QA7NR/bd8BQzsyovYDOzIAAA=",
+  "alt": "Fish drying on long mats, seen from above",
+  "title": "Art of Dried Fish Processing",
+  "by": "Muhammad Amdad Hossain",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Art_of_Dried_Fish_Processing.jpg"
+ },
+ "mango": {
+  "w": 1920,
+  "h": 1440,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#181818",
+  "tiny": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAADwAwCdASoSAA4APu1iqU2ppaOiMAgBMB2JQBWABH5yqqsdziI8TOrgAPvIE+m/iYiwjAtYpTXfaCQBsexrCN8FMyguTouTOr0uSXLMfD4MAO360gq30x4O1QyOH3pifFHVXRJQ4IC2j4OI/FPK5oMCdhl8ZWPREWvwprOzYYAAAA==",
+  "alt": "Ripening mangoes hanging low in a garden",
+  "title": "Mango Bangladesh 1",
+  "by": "Salim_Khandoker",
+  "lic": "CC BY-SA 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mango_Bangladesh_1.jpg"
+ },
+ "mangoclose": {
+  "w": 1920,
+  "h": 1440,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#080808",
+  "tiny": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAwBACdASoSAA4APu1iqU2ppaOiMAgBMB2JYwC2yCKlw2fjmV/m7vrs8QAA4m/3m2TNi4tFWkKoFsRvuakVK28g3hornXqQ7nwhKKQsPBsCszjE+50BUPGyTZhqk/XkrqRqQN9WAnSOo6SIQxJNpRtAAAA=",
+  "alt": "A large mango on the tree",
+  "title": "Mango Bangladesh 5",
+  "by": "Salim_Khandoker",
+  "lic": "CC BY-SA 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mango_Bangladesh_5.jpg"
+ },
+ "borhani": {
+  "w": 1920,
+  "h": 1440,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#888878",
+  "tiny": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAACQAwCdASoSAA4APu1iqU2ppaOiMAgBMB2JQBdgApXJ41xfmBlAAP6U/CeRxDAg+97nB5PQqpkKkLZIlZgLoa3g1aLjU1T+GDbMblgr19r7/B1RP7qRATooLwAAAA==",
+  "alt": "A glass of borhani, a spiced yoghurt drink",
+  "title": "A Glass of Borhani",
+  "by": "DarkSpartan",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:A_Glass_of_Borhani.jpg"
+ },
+ "prawn": {
+  "w": 1920,
+  "h": 1280,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#c8c8c8",
+  "tiny": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAAAwBACdASoSAAwAPu1iqU2ppaOiMAgBMB2JZACxDExDMRmYiJuVz0h+0AAA/rEBxNeHZJAj/W21gnqJrChmS9H0FyxQ5Ha1Tqz5emNh1IP61tT0FXCucIhv038tXmUa4m4Fx/anB1wW/GHYN086U/W8bRjdXIqVkYIVuUOqdQs07KgFLIEyaAAA",
+  "alt": "Prawn curry on a long white dish",
+  "title": "Bangladeshi Prawn Curry",
+  "by": "Jubair1985",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bangladeshi_Prawn_Curry.jpg"
+ },
+ "nihari": {
+  "w": 1920,
+  "h": 1282,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#b8a8a8",
+  "tiny": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAwBACdASoSAAwAPu1iqU2ppaOiMAgBMB2JYgCdACPuMCFCjx26zhLygAAA/Kxu/zF0UgO042etoR5XdLQpfMH48ugZ4A5URNzR261C9wa9Gpoz7GVS2l51l1v+UvOtThABqkCUfMgAAA==",
+  "alt": "Nihari in a clay pot with coriander",
+  "title": "নিহারী হালিম",
+  "by": "Munni Akter Mim",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%BE%E0%A6%B0%E0%A7%80_%E0%A6%B9%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%AE.jpg"
+ },
+ "tikka": {
+  "w": 3840,
+  "h": 2560,
+  "sizes": [
+   480,
+   960,
+   1600,
+   2560
+  ],
+  "tone": "#180808",
+  "tiny": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAAAQBACdASoSAAwAPu1iqU2ppaOiMAgBMB2JbACdMoRwACKedaI8Ot5A4AD+5pCWPTSXS8DNH+ruZ+xLH2lBx/tWQwqdmDu3mCorc8TW4kP3fRklddAeRe5BKo8QUtFDIPlO6yN3RZdA84ax5SqgKhuibn84vKrmAVmVddzMBNmfOAAA",
+  "alt": "Red kebab on skewers over coals in Nazira Bazar, Old Dhaka",
+  "title": "টিক্কা বটি কাবাব, নাজিরাবাজার, পুরান ঢাকা",
+  "by": "Ruhan",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%E0%A6%9F%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%95%E0%A6%BE_%E0%A6%AC%E0%A6%9F%E0%A6%BF_%E0%A6%95%E0%A6%BE%E0%A6%AC%E0%A6%BE%E0%A6%AC,_%E0%A6%A8%E0%A6%BE%E0%A6%9C%E0%A6%BF%E0%A6%B0%E0%A6%BE%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0,_%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A6%BE%E0%A6%A8_%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE.jpg"
+ }
+}
